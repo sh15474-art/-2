@@ -1,0 +1,736 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>はまだ高校 オープンスクール2026 - コケニキの特別解剖授業へGO！</title>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts (Noto Sans JP, Yusei Magic for handwritten style, Lilita One) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Lilita+One&family=Noto+Sans+JP:wght@400;700;900&family=Yusei+Magic&display=swap" rel="stylesheet">
+    <style>
+        .font-handwritten {
+            font-family: 'Yusei Magic', sans-serif;
+        }
+        .font-pop {
+            font-family: 'Lilita One', sans-serif;
+        }
+        body {
+            font-family: 'Noto Sans JP', sans-serif;
+            background-color: #fcfbf7;
+        }
+        /* ドット背景の再現 */
+        .dot-bg {
+            background-image: radial-gradient(#e2e8f0 1.5px, transparent 1.5px);
+            background-size: 24px 24px;
+        }
+        /* 炎のアニメーション */
+        @keyframes pulse-fire {
+            0%, 100__% { transform: scale(1); filter: drop-shadow(0 0 8px rgba(239, 68, 68, 0.7)); }
+            50% { transform: scale(1.05); filter: drop-shadow(0 0 15px rgba(245, 158, 11, 0.9)); }
+        }
+        .animate-fire {
+            animation: pulse-fire 2s infinite ease-in-out;
+        }
+        /* ふわふわ浮遊 */
+        @keyframes float {
+            0%, 100% { transform: translateY(0px) rotate(0deg); }
+            50% { transform: translateY(-10px) rotate(2deg); }
+        }
+        .animate-float {
+            animation: float 4s infinite ease-in-out;
+        }
+        /* 生物カード：うごめくボーダー */
+        @keyframes border-glow {
+            0%, 100% { border-color: #ef4444; box-shadow: 0 0 15px rgba(239,68,68,0.6); }
+            50% { border-color: #f97316; box-shadow: 0 0 25px rgba(249,115,22,0.9); }
+        }
+        .animate-border-glow {
+            animation: border-glow 1.5s infinite;
+        }
+    </style>
+</head>
+<body class="dot-bg text-slate-800 overflow-x-hidden">
+
+    <!-- ヒーローセクション -->
+    <header class="relative overflow-hidden bg-gradient-to-b from-amber-100 via-orange-50 to-white pt-8 pb-16 border-b-4 border-slate-900">
+        <!-- 背景の落書き風装飾 -->
+        <div class="absolute top-4 left-4 opacity-10 text-6xl font-pop select-none pointer-events-none">Wow!!!!!</div>
+        <div class="absolute bottom-10 right-4 opacity-10 text-5xl font-pop select-none pointer-events-none">I want you!</div>
+
+        <div class="container mx-auto px-4 max-w-5xl">
+            <!-- 校章と手書き風タイトル -->
+            <div class="flex flex-col items-center justify-center text-center mb-6">
+                <!-- 手書きHH校章の再現 -->
+                <div class="flex items-center gap-4 mb-3">
+                    <div class="w-16 h-16 border-4 border-blue-600 rounded-full flex items-center justify-center bg-white shadow-md">
+                        <span class="text-blue-600 font-bold text-2xl font-handwritten">HH</span>
+                    </div>
+                    <span class="text-sm bg-blue-600 text-white font-bold px-3 py-1 rounded-full uppercase tracking-wider">Public School</span>
+                </div>
+                
+                <h2 class="text-3xl md:text-5xl font-handwritten text-slate-900 tracking-wider mb-2 drop-shadow">
+                    浜田高校
+                </h2>
+                <div class="text-red-500 font-pop text-2xl md:text-3xl tracking-widest font-bold animate-pulse">
+                    ★ OPEN SCHOOL 2026 ★
+                </div>
+            </div>
+
+            <!-- メインビジュアル / キャラクター登場エリア -->
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 items-center mt-8 bg-white border-4 border-slate-900 rounded-3xl p-6 md:p-8 shadow-[8px_8px_0px_0px_rgba(15,23,42,1)] relative">
+                
+                <!-- 左側：モッソリーニ（ペルソナキャラ）の叫び -->
+                <div class="lg:col-span-4 flex flex-col items-center text-center border-b lg:border-b-0 lg:border-r border-slate-200 pb-6 lg:pb-0 lg:pr-6">
+                    <!-- 燃えるモッソリーニ風キャラクター (SVGアート) -->
+                    <div class="relative w-48 h-48 mb-4 animate-fire">
+                        <svg viewBox="0 0 200 200" class="w-full h-full">
+                            <!-- 炎の髪 -->
+                            <path d="M 50,80 C 30,30 60,10 100,10 C 140,10 170,30 150,80 Z" fill="#EF4444" />
+                            <path d="M 70,80 C 60,40 80,25 100,25 C 120,25 140,40 130,80 Z" fill="#F59E0B" />
+                            <path d="M 85,80 C 80,55 90,45 100,45 C 110,45 120,55 115,80 Z" fill="#FCD34D" />
+                            <!-- ハートマーク -->
+                            <path d="M 25,25 C 15,10 5,20 25,40 C 45,20 35,10 25,25 Z" fill="#EF4444" transform="rotate(-15, 25, 25)" />
+                            <!-- 青い顔 -->
+                            <circle cx="100" cy="115" r="55" fill="#3B82F6" stroke="#0F172A" stroke-width="6" />
+                            <!-- 目 (白目と燃える瞳) -->
+                            <circle cx="80" cy="105" r="12" fill="#FFFFFF" stroke="#0F172A" stroke-width="4" />
+                            <circle cx="80" cy="105" r="5" fill="#EF4444" />
+                            <circle cx="120" cy="105" r="12" fill="#FFFFFF" stroke="#0F172A" stroke-width="4" />
+                            <circle cx="120" cy="105" r="5" fill="#EF4444" />
+                            <!-- 叫ぶ口と赤いベロ -->
+                            <path d="M 75,135 Q 100,120 125,135 Q 100,155 75,135 Z" fill="#1E293B" stroke="#0F172A" stroke-width="4" />
+                            <path d="M 85,137 Q 100,128 115,137 C 115,147 85,147 85,137 Z" fill="#EF4444" />
+                            <!-- 耳から流れる涙風の青 -->
+                            <path d="M 40,115 C 30,115 35,135 30,145" stroke="#3B82F6" stroke-width="4" fill="none" stroke-linecap="round" />
+                            <path d="M 160,115 C 170,115 165,135 170,145" stroke="#3B82F6" stroke-width="4" fill="none" stroke-linecap="round" />
+                        </svg>
+                        <!-- ネームタグ -->
+                        <span class="absolute -bottom-2 bg-yellow-300 text-slate-900 border-2 border-slate-900 font-bold px-3 py-0.5 rounded-md text-xs rotate-2 shadow">
+                            モッソリーニ (15)
+                        </span>
+                    </div>
+
+                    <div class="bg-red-50 border-2 border-dashed border-red-300 rounded-xl p-3 text-left w-full">
+                        <div class="text-xs text-red-600 font-bold mb-1">🔥 モッソリーニの心の叫び</div>
+                        <p class="text-sm font-handwritten text-slate-700 leading-relaxed">
+                            「帰国子女！目立ちたくたい！恋愛したい！ゲームが好きな男、一人っ子、犬が大好き！全部はまだ高で叶えてやるぜ！！」
+                        </p>
+                    </div>
+                </div>
+
+                <!-- 中央：インパクトキャッチコピー & 開催日 -->
+                <div class="lg:col-span-5 text-center lg:text-left py-4 flex flex-col justify-between h-full">
+                    <div>
+                        <div class="inline-block bg-yellow-300 text-slate-900 font-bold px-4 py-1 rounded-lg border-2 border-slate-900 transform -rotate-1 mb-4 text-sm">
+                            マッコリーニ・ムッコリーニ・モッソリーニも推薦！
+                        </div>
+                        <h1 class="text-3xl md:text-4xl font-extrabold text-slate-900 leading-tight mb-4">
+                            キミの個性が、<br>
+                            <span class="bg-gradient-to-r from-red-500 to-orange-500 text-transparent bg-clip-text">爆発する1日。</span><br>
+                            はまだ高で待ってるぜ！
+                        </h1>
+                    </div>
+
+                    <!-- 開催概要ミニカード -->
+                    <div class="bg-slate-900 text-white rounded-2xl p-4 shadow-lg border-2 border-slate-700">
+                        <p class="text-xs text-amber-300 font-bold tracking-widest uppercase">📅 EVENT DATE</p>
+                        <p class="text-xl md:text-2xl font-bold font-handwritten mt-1 text-yellow-100">
+                            令和8年8月5日(水) 開催！
+                        </p>
+                        <p class="text-xs text-slate-400 mt-1">対象：中学3年生・保護者（1、2年生も歓迎！）</p>
+                    </div>
+                </div>
+
+                <!-- 右側：コケニキの誘惑（超・強調仕様） -->
+                <div class="lg:col-span-3 flex flex-col items-center text-center bg-red-50 border-4 border-red-500 rounded-2xl p-4 relative overflow-hidden shadow-[0_0_15px_rgba(239,68,68,0.4)]">
+                    <div class="absolute -top-1 -right-1 bg-red-600 text-white text-[9px] px-2.5 py-1 rounded-bl-xl font-bold font-pop animate-bounce">
+                        超注目!!!
+                    </div>
+                    
+                    <!-- コケニキ (ニワトリ+フライドチキンのシュールなSVGイラスト) -->
+                    <div class="w-32 h-32 mb-2 animate-float relative">
+                        <svg viewBox="0 0 120 120" class="w-full h-full">
+                            <!-- ニワトリの頭 -->
+                            <circle cx="45" cy="50" r="25" fill="#FFFFFF" stroke="#0F172A" stroke-width="4" />
+                            <!-- トサカ -->
+                            <path d="M 35,25 Q 45,10 45,25 Q 55,10 55,25 Q 65,15 55,30" fill="#EF4444" stroke="#0F172A" stroke-width="2" />
+                            <!-- 目 -->
+                            <circle cx="55" cy="45" r="4" fill="#000" />
+                            <!-- クチバシ -->
+                            <polygon points="65,45 78,50 65,55" fill="#F59E0B" stroke="#0F172A" stroke-width="2" />
+                            <!-- 肉垂 -->
+                            <path d="M 60,55 Q 63,65 57,65 Z" fill="#EF4444" />
+                            
+                            <!-- フライドチキン（相棒/好物） -->
+                            <g transform="translate(60, 55) scale(0.7)">
+                                <path d="M 20,20 C 10,10 0,20 10,35 C 20,50 40,45 50,30 C 60,15 40,10 20,20 Z" fill="#B45309" stroke="#0F172A" stroke-width="4" />
+                                <path d="M 15,15 C 25,25 30,20 35,15" stroke="#F59E0B" stroke-width="3" fill="none" />
+                            </g>
+                        </svg>
+                        <span class="absolute -top-1 right-1 bg-yellow-300 text-slate-900 font-extrabold text-[10px] px-2 py-0.5 rounded-full border border-slate-900 rotate-12 shadow">
+                            脳の解剖するよ！
+                        </span>
+                    </div>
+
+                    <p class="text-sm font-bold text-slate-800 font-handwritten">
+                        コケニキ (28)
+                    </p>
+                    <p class="text-[11px] text-white font-bold bg-red-600 px-3 py-0.5 rounded-full mt-1 animate-pulse">
+                        🍗 限定12名の極秘オペ
+                    </p>
+                    <p class="text-xs text-slate-700 mt-2 leading-tight font-bold">
+                        「ニワトリの脳を完全に解明します。ご奉仕あり🍗」
+                    </p>
+                </div>
+
+            </div>
+        </div>
+    </header>
+
+    <!-- 生物授業(コケニキ)特別フィーチャーセクション -->
+    <section class="py-12 bg-gradient-to-r from-red-500/10 via-orange-500/5 to-red-500/10 border-b-4 border-slate-900">
+        <div class="container mx-auto px-4 max-w-5xl">
+            <div class="bg-white border-4 border-slate-900 rounded-3xl p-6 md:p-8 shadow-[8px_8px_0px_0px_rgba(239,68,68,1)] relative overflow-hidden">
+                <!-- 背景に巨大な唐揚げやトサカの影 -->
+                <div class="absolute -right-10 -bottom-10 opacity-5 pointer-events-none text-[200px]">🍗</div>
+                
+                <div class="grid grid-cols-1 md:grid-cols-12 gap-6 items-center">
+                    <div class="md:col-span-8 space-y-4">
+                        <div class="inline-flex items-center gap-2 bg-red-500 text-white font-extrabold text-xs px-4 py-1.5 rounded-full uppercase tracking-wider">
+                            <span>🔥 注目度No.1体験授業</span>
+                            <span class="bg-yellow-300 text-slate-950 px-1.5 py-0.2 rounded font-mono">残りわずか</span>
+                        </div>
+                        <h3 class="text-2xl md:text-4xl font-extrabold text-slate-900 font-handwritten leading-tight">
+                            「ニワトリの脳の解剖」をやる理由。<br>
+                            生物担当・コケニキが語る衝撃の真実！
+                        </h3>
+                        <p class="text-sm text-slate-700 leading-relaxed">
+                            「脳ってどうなってるの？」そのギモンを本物のニワトリの頭部標本を使って、徹底的に解剖していきます。
+                            少人数制（わずか12人！）の超プレミアム指導。生物学の最高峰スリルを君に！
+                        </p>
+                        <div class="grid grid-cols-2 sm:grid-cols-3 gap-3 pt-2">
+                            <div class="bg-red-50 border border-red-200 p-2.5 rounded-xl text-center">
+                                <span class="block text-xl">🧠</span>
+                                <span class="text-xs font-bold text-red-800">実物解剖に挑戦</span>
+                            </div>
+                            <div class="bg-amber-50 border border-amber-200 p-2.5 rounded-xl text-center">
+                                <span class="block text-xl">🍗</span>
+                                <span class="text-xs font-bold text-amber-800">唐揚げの秘密も？</span>
+                            </div>
+                            <div class="bg-slate-50 border border-slate-200 p-2.5 rounded-xl text-center col-span-2 sm:col-span-1">
+                                <span class="block text-xl">🎓</span>
+                                <span class="text-xs font-bold text-slate-800">高校生物を先取り</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="md:col-span-4 flex flex-col items-center bg-red-50 border-3 border-dashed border-red-500 rounded-2xl p-6 text-center">
+                        <p class="text-xs font-bold text-red-600 mb-2">＼コケニキからの挑戦状／</p>
+                        <div class="text-5xl mb-2">🐔</div>
+                        <p class="text-sm font-handwritten font-bold text-slate-800 leading-relaxed">
+                            「見るだけじゃない。キミ自身の手で、生命の神秘を切り拓け！」
+                        </p>
+                        <a href="#register-section" class="mt-4 w-full bg-red-500 hover:bg-red-600 text-white font-extrabold text-xs py-3 rounded-xl shadow-md hover:translate-y-0.5 transition-all block">
+                            生物を選択して申し込む 🏃‍♂️
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- タイムスケジュール & 会場情報 -->
+    <section class="py-12 bg-white">
+        <div class="container mx-auto px-4 max-w-5xl">
+            <div class="text-center mb-10">
+                <span class="text-xs bg-amber-200 text-amber-900 font-extrabold px-3 py-1 rounded-full uppercase tracking-wider">Schedule</span>
+                <h3 class="text-2xl md:text-3xl font-extrabold mt-2 text-slate-900 font-handwritten">当日のワクワク工程表</h3>
+                <p class="text-sm text-slate-500 mt-1">浜田高校の楽しさをギュッと詰め込んだ1日！</p>
+            </div>
+
+            <!-- スケジュールタイムライン -->
+            <div class="border-4 border-slate-900 rounded-2xl overflow-hidden shadow-[4px_4px_0px_0px_rgba(15,23,42,1)] bg-amber-50/50">
+                <table class="w-full text-left border-collapse">
+                    <thead>
+                        <tr class="bg-slate-900 text-white text-sm md:text-base">
+                            <th class="p-4 border-b border-slate-700 font-bold w-1/4">対象・時間</th>
+                            <th class="p-4 border-b border-slate-700 font-bold w-1/2">内容</th>
+                            <th class="p-4 border-b border-slate-700 font-bold w-1/4">会場</th>
+                        </tr>
+                    </thead>
+                    <tbody class="divide-y divide-slate-200 text-sm md:text-base">
+                        <tr class="hover:bg-amber-100/30 transition-colors">
+                            <td class="p-4">
+                                <span class="bg-slate-200 text-slate-800 text-xs px-2 py-1 rounded font-bold mr-2 block md:inline-block mb-1 md:mb-0">全員</span>
+                                <span class="font-mono font-bold">8:40 - 9:10</span>
+                            </td>
+                            <td class="p-4 font-bold">受付・教室へ入室</td>
+                            <td class="p-4 text-slate-600">各教室</td>
+                        </tr>
+                        <tr class="hover:bg-amber-100/30 transition-colors">
+                            <td class="p-4">
+                                <span class="bg-slate-200 text-slate-800 text-xs px-2 py-1 rounded font-bold mr-2 block md:inline-block mb-1 md:mb-0">全員</span>
+                                <span class="font-mono font-bold">9:10 - 9:50</span>
+                            </td>
+                            <td class="p-4">
+                                <p class="font-bold text-blue-600">開会行事（挨拶・学校紹介・日程説明等）</p>
+                                <p class="text-xs text-slate-500 mt-1">浜田高校の魅力、先輩たちが楽しくプレゼンするよ！</p>
+                            </td>
+                            <td class="p-4 text-slate-600">各授業体験教室</td>
+                        </tr>
+                        <tr class="hover:bg-amber-100/30 transition-colors bg-red-50/50">
+                            <td class="p-4">
+                                <span class="bg-red-500 text-white text-xs px-2 py-1 rounded font-bold mr-2 block md:inline-block mb-1 md:mb-0">メイン!</span>
+                                <span class="font-mono font-bold text-red-600">10:00 - 10:50</span>
+                            </td>
+                            <td class="p-4">
+                                <p class="font-bold text-slate-900 text-base">授業体験（1科目の授業を選択）</p>
+                                <p class="text-xs text-red-500 mt-1 font-bold">★下から第3希望まで選んで応募しよう！コケニキの生物「脳の解剖」は限定12名！</p>
+                            </td>
+                            <td class="p-4 text-slate-600 font-bold">【各授業体験教室】</td>
+                        </tr>
+                        <tr class="hover:bg-amber-100/30 transition-colors">
+                            <td class="p-4">
+                                <span class="bg-slate-200 text-slate-800 text-xs px-2 py-1 rounded font-bold mr-2 block md:inline-block mb-1 md:mb-0">全員</span>
+                                <span class="font-mono font-bold">10:50 - 11:00</span>
+                            </td>
+                            <td class="p-4">生徒による浜高紹介・アンケート記入</td>
+                            <td class="p-4 text-slate-600">各教室</td>
+                        </tr>
+                        <tr class="hover:bg-amber-100/30 transition-colors">
+                            <td class="p-4">
+                                <span class="bg-indigo-100 text-indigo-800 text-xs px-2 py-1 rounded font-bold mr-2 block md:inline-block mb-1 md:mb-0">希望者</span>
+                                <span class="font-mono font-bold text-indigo-700">11:10 - 12:10</span>
+                            </td>
+                            <td class="p-4">
+                                <p class="font-bold">部活動体験・見学</p>
+                                <p class="text-xs text-slate-500 mt-1">高校生活といえば部活！どんな雰囲気か実際にチェック！</p>
+                            </td>
+                            <td class="p-4 text-slate-600">【各実施場所】</td>
+                        </tr>
+                        <tr class="hover:bg-amber-100/30 transition-colors">
+                            <td class="p-4">
+                                <span class="bg-indigo-100 text-indigo-800 text-xs px-2 py-1 rounded font-bold mr-2 block md:inline-block mb-1 md:mb-0">希望者</span>
+                                <span class="font-mono font-bold text-indigo-700">11:10 - 12:10</span>
+                            </td>
+                            <td class="p-4">浜高Q＆A、相談・座談会</td>
+                            <td class="p-4 text-slate-600">【会議室】</td>
+                        </tr>
+                        <tr class="hover:bg-amber-100/30 transition-colors">
+                            <td class="p-4">
+                                <span class="bg-indigo-100 text-indigo-800 text-xs px-2 py-1 rounded font-bold mr-2 block md:inline-block mb-1 md:mb-0">希望者</span>
+                                <span class="font-mono font-bold text-indigo-700">12:20 - 13:00</span>
+                            </td>
+                            <td class="p-4">寮見学・説明</td>
+                            <td class="p-4 text-slate-600">【記念館・寮・共同下宿】</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <!-- 会場情報 -->
+            <div class="mt-6 bg-slate-100 border-2 border-slate-300 rounded-xl p-4 flex flex-col md:flex-row justify-between items-start md:items-center gap-4">
+                <div>
+                    <span class="text-xs bg-slate-500 text-white font-bold px-2 py-0.5 rounded">会 場</span>
+                    <span class="text-sm font-bold text-slate-800 ml-2">浜田高校全日制校舎（浜田市黒川町 3749）等</span>
+                </div>
+                <div class="text-xs text-slate-500 bg-white border border-slate-200 px-3 py-1 rounded-lg">
+                    ⚠️ 中学3年生・保護者（多数の参加が予想されますので、中学1・2年生の参加はご遠慮ください）
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- メインイベント：面白体験授業カード！ -->
+    <section class="py-12 bg-amber-50">
+        <div class="container mx-auto px-4 max-w-5xl">
+            <div class="text-center mb-10">
+                <span class="text-xs bg-red-200 text-red-900 font-extrabold px-3 py-1 rounded-full uppercase tracking-wider">Experience Class</span>
+                <h3 class="text-2xl md:text-3xl font-extrabold mt-2 text-slate-900 font-handwritten">どれを受ける？わくわく体験授業ラインナップ</h3>
+                <p class="text-sm text-slate-500 mt-1">個性的な授業が目白押し！第3希望まで決めておこう！</p>
+            </div>
+
+            <!-- 授業カードグリッド -->
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+
+                <!-- 1. 国語 -->
+                <div class="bg-white border-3 border-slate-900 rounded-2xl p-5 shadow-[4px_4px_0px_0px_rgba(15,23,42,1)] hover:-translate-y-1 transition-transform flex flex-col justify-between">
+                    <div>
+                        <div class="flex justify-between items-center mb-3">
+                            <span class="bg-pink-100 text-pink-700 font-bold text-xs px-2.5 py-1 rounded-full">No.1 国語</span>
+                            <span class="text-xs text-slate-400">定員なし</span>
+                        </div>
+                        <h4 class="text-lg font-bold text-slate-900 mb-2">「枕草子」の「ありがたきもの」を通して</h4>
+                        <p class="text-xs text-slate-600 leading-relaxed">
+                            昔の人と今の人の「めったにないこと」を比べながら、言葉の意味の変化を楽しく考えます！
+                        </p>
+                    </div>
+                    <div class="mt-4 pt-3 border-t border-slate-100 flex items-center justify-between">
+                        <span class="text-xs text-slate-500">📚 古典と現代の脳内トラベル</span>
+                        <span class="text-blue-500 font-bold text-xs">おすすめ 👍</span>
+                    </div>
+                </div>
+
+                <!-- 2. 地理 -->
+                <div class="bg-white border-3 border-slate-900 rounded-2xl p-5 shadow-[4px_4px_0px_0px_rgba(15,23,42,1)] hover:-translate-y-1 transition-transform flex flex-col justify-between">
+                    <div>
+                        <div class="flex justify-between items-center mb-3">
+                            <span class="bg-emerald-100 text-emerald-700 font-bold text-xs px-2.5 py-1 rounded-full">No.2 地理</span>
+                            <span class="text-xs text-slate-400">定員なし</span>
+                        </div>
+                        <h4 class="text-lg font-bold text-slate-900 mb-2">防災と地理</h4>
+                        <p class="text-xs text-slate-600 leading-relaxed">
+                            地形図やハザードマップを使って、自分たちの地域を守る知恵を身につけよう。
+                        </p>
+                    </div>
+                    <div class="mt-4 pt-3 border-t border-slate-100 flex items-center justify-between">
+                        <span class="text-xs text-slate-500">🌍 実用度120％！防災ライフハック</span>
+                        <span class="text-blue-500 font-bold text-xs">おすすめ 👍</span>
+                    </div>
+                </div>
+
+                <!-- 3. 数学 -->
+                <div class="bg-white border-3 border-slate-900 rounded-2xl p-5 shadow-[4px_4px_0px_0px_rgba(15,23,42,1)] hover:-translate-y-1 transition-transform flex flex-col justify-between">
+                    <div>
+                        <div class="flex justify-between items-center mb-3">
+                            <span class="bg-blue-100 text-blue-700 font-bold text-xs px-2.5 py-1 rounded-full">No.3 数学</span>
+                            <span class="text-xs text-slate-400">定員なし</span>
+                        </div>
+                        <h4 class="text-lg font-bold text-slate-900 mb-2">「数楽入門」</h4>
+                        <p class="text-xs text-slate-600 leading-relaxed">
+                            思考力を問う面白いパズル問題を解きながら、数学が「楽しい（楽）」に変わる瞬間を体験！
+                        </p>
+                    </div>
+                    <div class="mt-4 pt-3 border-t border-slate-100 flex items-center justify-between">
+                        <span class="text-xs text-slate-500">🧮 脳トレ系アハ体験</span>
+                        <span class="text-red-500 font-bold text-xs">超人気 🔥</span>
+                    </div>
+                </div>
+
+                <!-- 4. 物理 -->
+                <div class="bg-white border-3 border-slate-900 rounded-2xl p-5 shadow-[4px_4px_0px_0px_rgba(15,23,42,1)] hover:-translate-y-1 transition-transform flex flex-col justify-between">
+                    <div>
+                        <div class="flex justify-between items-center mb-3">
+                            <span class="bg-purple-100 text-purple-700 font-bold text-xs px-2.5 py-1 rounded-full">No.4 物理</span>
+                            <span class="text-xs bg-red-100 text-red-700 px-2 py-0.5 rounded font-bold">限定36人</span>
+                        </div>
+                        <h4 class="text-lg font-bold text-slate-900 mb-2">波の性質を知ろう</h4>
+                        <p class="text-xs text-slate-600 leading-relaxed">
+                            音や光など、身の回りに隠された「波」の不思議。視覚的に理解する感動を実験でお届け！
+                        </p>
+                    </div>
+                    <div class="mt-4 pt-3 border-t border-slate-100 flex items-center justify-between">
+                        <span class="text-xs text-slate-500">⚡ 波長ピタッとシンクロ実験</span>
+                        <span class="text-amber-500 font-bold text-xs">要予約 ⚠️</span>
+                    </div>
+                </div>
+
+                <!-- 5. 化学 -->
+                <div class="bg-white border-3 border-slate-900 rounded-2xl p-5 shadow-[4px_4px_0px_0px_rgba(15,23,42,1)] hover:-translate-y-1 transition-transform flex flex-col justify-between">
+                    <div>
+                        <div class="flex justify-between items-center mb-3">
+                            <span class="bg-amber-100 text-amber-700 font-bold text-xs px-2.5 py-1 rounded-full">No.5 化学</span>
+                            <span class="text-xs bg-red-100 text-red-700 px-2 py-0.5 rounded font-bold">限定20人</span>
+                        </div>
+                        <h4 class="text-lg font-bold text-slate-900 mb-2">高分子化合物（ナイロン）をつくってみよう！</h4>
+                        <p class="text-xs text-slate-600 leading-relaxed">
+                            フラスコの中で起こる魔法！キミの手で、世界初の合成繊維「ナイロン」を生み出す大人気実験。
+                        </p>
+                    </div>
+                    <div class="mt-4 pt-3 border-t border-slate-100 flex items-center justify-between">
+                        <span class="text-xs text-slate-500">🧪 錬金術師になれるかも？！</span>
+                        <span class="text-red-500 font-bold text-xs">即満員注意 🚨</span>
+                    </div>
+                </div>
+
+                <!-- 6. 生物 (コケニキの部屋 - ウルトラ強調仕様) -->
+                <div class="bg-gradient-to-br from-red-50 to-orange-100 border-4 animate-border-glow rounded-2xl p-5 hover:-translate-y-2 transition-transform flex flex-col justify-between relative overflow-hidden shadow-2xl col-span-1">
+                    <!-- はみ出し吹き出し -->
+                    <div class="absolute -top-1 -left-1 bg-yellow-300 text-slate-900 font-extrabold text-[10px] px-2.5 py-1 border-b-2 border-r-2 border-slate-900 rounded-tl-xl rounded-br-xl uppercase tracking-wider z-10">
+                        ✨ 目玉授業! 限定12人 ✨
+                    </div>
+                    
+                    <div class="absolute -right-6 -bottom-6 opacity-10">
+                        <span class="text-9xl font-pop">🐔</span>
+                    </div>
+                    <div class="pt-4">
+                        <div class="flex justify-between items-center mb-3">
+                            <span class="bg-red-600 text-white font-black text-xs px-3 py-1 rounded-full">No.6 生物</span>
+                            <span class="text-xs font-bold text-red-600 bg-red-100 px-2.5 py-0.5 rounded-full">即締切注意!!</span>
+                        </div>
+                        <h4 class="text-xl font-black text-red-600 mb-2 font-handwritten flex items-center gap-1.5">
+                            🐔 ニワトリの脳の解剖
+                        </h4>
+                        <p class="text-xs text-slate-800 leading-relaxed font-bold bg-white/70 p-2.5 rounded-xl border border-red-200">
+                            「脳の全構造に迫る！」コケニキ(28)がメスと顕微鏡を手に直々レクチャー。高校生物の常識を超える超リアル講義。オペの後は秘密のから揚げご奉仕あり🍗
+                        </p>
+                    </div>
+                    <div class="mt-4 pt-3 border-t border-red-300 flex items-center justify-between z-10">
+                        <span class="text-xs text-red-700 font-black flex items-center gap-1">
+                            <span>🍗</span> コケニキと禁断のオペ室
+                        </span>
+                        <span class="text-white bg-red-600 font-bold text-[10px] px-2 py-0.5 rounded animate-pulse">
+                            第一希望殺到 👑
+                        </span>
+                    </div>
+                </div>
+
+                <!-- 7. 英語 -->
+                <div class="bg-white border-3 border-slate-900 rounded-2xl p-5 shadow-[4px_4px_0px_0px_rgba(15,23,42,1)] hover:-translate-y-1 transition-transform flex flex-col justify-between">
+                    <div>
+                        <div class="flex justify-between items-center mb-3">
+                            <span class="bg-sky-100 text-sky-700 font-bold text-xs px-2.5 py-1 rounded-full">No.7 英語</span>
+                            <span class="text-xs text-slate-400">定員なし</span>
+                        </div>
+                        <h4 class="text-lg font-bold text-slate-900 mb-2">Welcome to Hamako English class!</h4>
+                        <p class="text-xs text-slate-600 leading-relaxed font-handwritten">
+                            Let's practice English together! 英語で楽しくコミュニケーション！モッソリーニのようなグローバル男子も集まれ！
+                        </p>
+                    </div>
+                    <div class="mt-4 pt-3 border-t border-slate-100 flex items-center justify-between">
+                        <span class="text-xs text-slate-500">💬 Wow! I want you! に迫る</span>
+                        <span class="text-blue-500 font-bold text-xs">大歓迎 🗣️</span>
+                    </div>
+                </div>
+
+                <!-- 8. 美術 -->
+                <div class="bg-white border-3 border-slate-900 rounded-2xl p-5 shadow-[4px_4px_0px_0px_rgba(15,23,42,1)] hover:-translate-y-1 transition-transform flex flex-col justify-between">
+                    <div>
+                        <div class="flex justify-between items-center mb-3">
+                            <span class="bg-amber-100 text-amber-700 font-bold text-xs px-2.5 py-1 rounded-full">No.8 美術</span>
+                            <span class="text-xs bg-red-100 text-red-700 px-2 py-0.5 rounded font-bold">限定24人</span>
+                        </div>
+                        <h4 class="text-lg font-bold text-slate-900 mb-2">平面作品を制作します。</h4>
+                        <p class="text-xs text-slate-600 leading-relaxed">
+                            自分のアイデアを形にするアート時間。コケニキやモッソリーニのような強烈なキャラをキャンバスにぶちまけよう！
+                        </p>
+                    </div>
+                    <div class="mt-4 pt-3 border-t border-slate-100 flex items-center justify-between">
+                        <span class="text-xs text-slate-500">🎨 ゴッホも驚く表現力爆発</span>
+                        <span class="text-amber-500 font-bold text-xs">要予約 ⚠️</span>
+                    </div>
+                </div>
+
+                <!-- 9. 情報 (VR) -->
+                <div class="bg-blue-50 border-3 border-blue-600 rounded-2xl p-5 shadow-[4px_4px_0px_0px_rgba(37,99,235,1)] hover:-translate-y-1 transition-transform flex flex-col justify-between relative overflow-hidden">
+                    <div>
+                        <div class="flex justify-between items-center mb-3">
+                            <span class="bg-blue-600 text-white font-bold text-xs px-2.5 py-1 rounded-full">No.9 情報</span>
+                            <span class="text-xs bg-red-100 text-red-700 px-2 py-0.5 rounded font-bold">限定20人</span>
+                        </div>
+                        <h4 class="text-lg font-bold text-blue-900 mb-2">「仮想空間へ go!」</h4>
+                        <p class="text-xs text-slate-700 leading-relaxed">
+                            浜田にいながらどこにでも行けちゃう？！最新のVR技術を体験し、ICTが切り拓く未来のセカイをちょっと先取り。
+                        </p>
+                    </div>
+                    <div class="mt-4 pt-3 border-t border-blue-200 flex items-center justify-between">
+                        <span class="text-xs text-blue-600 font-bold">🥽 君の視界をバグらせる未来体験</span>
+                        <span class="text-blue-600 font-bold text-xs">激アツ ⚡</span>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- インタラクティブ：第一希望シミュレーター -->
+    <section class="py-12 bg-white">
+        <div class="container mx-auto px-4 max-w-xl">
+            <div class="bg-slate-900 text-white border-4 border-slate-950 rounded-3xl p-6 shadow-[8px_8px_0px_0px_rgba(245,158,11,1)] text-center relative overflow-hidden">
+                <div class="absolute top-2 right-2 bg-red-500 text-white text-[10px] font-bold px-2 py-0.5 rounded rotate-12">お試し判定</div>
+                
+                <h4 class="text-xl font-bold mb-2 font-handwritten text-yellow-300">🎮 あなたにぴったりの体験授業は？</h4>
+                <p class="text-xs text-slate-300 mb-6">好きなキーワードを選んで、おすすめの授業をチェック！</p>
+                
+                <div class="grid grid-cols-2 gap-3 mb-6">
+                    <button onclick="checkClass('love')" class="bg-slate-800 hover:bg-slate-700 border-2 border-slate-700 hover:border-pink-500 text-xs py-2 rounded-xl transition-all font-bold">
+                        💖 恋愛・目立ちたい
+                    </button>
+                    <button onclick="checkClass('food')" class="bg-slate-800 hover:bg-slate-700 border-2 border-slate-700 hover:border-amber-500 text-xs py-2 rounded-xl transition-all font-bold">
+                        🍗 から揚げ・解剖（大本命!）
+                    </button>
+                    <button onclick="checkClass('future')" class="bg-slate-800 hover:bg-slate-700 border-2 border-slate-700 hover:border-blue-500 text-xs py-2 rounded-xl transition-all font-bold">
+                        🥽 仮想空間・パソコン
+                    </button>
+                    <button onclick="checkClass('study')" class="bg-slate-800 hover:bg-slate-700 border-2 border-slate-700 hover:border-emerald-500 text-xs py-2 rounded-xl transition-all font-bold">
+                        📐 クイズ・考えること
+                    </button>
+                </div>
+
+                <!-- 診断結果表示枠 -->
+                <div id="result-box" class="hidden bg-slate-800 border-2 border-slate-700 p-4 rounded-xl text-left transition-all">
+                    <p class="text-[10px] text-yellow-400 font-bold uppercase tracking-wider">🎯 判定結果 🎯</p>
+                    <h5 id="result-title" class="text-base font-bold text-white mt-1">授業名</h5>
+                    <p id="result-desc" class="text-xs text-slate-300 mt-1 leading-relaxed">解説</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 参加登録セクション (申し込み風フォーム) -->
+    <section id="register-section" class="py-16 bg-gradient-to-t from-orange-100 to-white border-t-4 border-slate-900 relative">
+        <div class="container mx-auto px-4 max-w-2xl">
+            <!-- 手書き風見出し -->
+            <div class="text-center mb-10">
+                <span class="text-6xl font-pop block mb-2 text-orange-400">JOIN US!</span>
+                <h3 class="text-3xl font-extrabold text-slate-900 font-handwritten">オープンスクールに参加登録する</h3>
+                <p class="text-sm text-slate-600 mt-2">
+                    キミの一歩が、ここからはじまる。コケニキの生物授業、定員が埋まる前に確保だ！
+                </p>
+            </div>
+
+            <!-- ダミー申し込みフォーム -->
+            <form onsubmit="handleSubmit(event)" class="bg-white border-4 border-slate-900 rounded-3xl p-6 md:p-8 shadow-[8px_8px_0px_0px_rgba(15,23,42,1)] space-y-5">
+                <div>
+                    <label class="block text-sm font-bold text-slate-800 mb-1">お名前 (ふりがな) <span class="text-red-500">*</span></label>
+                    <input type="text" required placeholder="はまだ たろう" class="w-full px-4 py-2 border-2 border-slate-300 rounded-xl focus:border-slate-900 focus:outline-none text-sm transition-all">
+                </div>
+
+                <div>
+                    <label class="block text-sm font-bold text-slate-800 mb-1">現在の中学校名 <span class="text-red-500">*</span></label>
+                    <input type="text" required placeholder="浜田第一中学校" class="w-full px-4 py-2 border-2 border-slate-300 rounded-xl focus:border-slate-900 focus:outline-none text-sm transition-all">
+                </div>
+
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
+                    <div>
+                        <label class="block text-sm font-bold text-slate-800 mb-1">第1希望の体験授業 <span class="text-red-500">*</span></label>
+                        <select required class="w-full px-3 py-2 border-2 border-indigo-500 rounded-xl focus:border-slate-900 focus:outline-none text-sm bg-indigo-50 font-bold text-indigo-900">
+                            <option value="">選択してください</option>
+                            <option value="6" selected>🔥 6. 生物「ニワトリの脳の解剖」</option>
+                            <option value="1">1. 国語「ありがたきもの」</option>
+                            <option value="2">2. 地理「防災と地理」</option>
+                            <option value="3">3. 数学「数楽入門」</option>
+                            <option value="4">4. 物理「波の性質を知ろう」</option>
+                            <option value="5">5. 化学「ナイロンをつくろう」</option>
+                            <option value="7">7. 英語「Welcome to Hamako!」</option>
+                            <option value="8">8. 美術「平面作品制作」</option>
+                            <option value="9">9. 情報「仮想空間へ go! (VR)」</option>
+                        </select>
+                    </div>
+                    <div>
+                        <label class="block text-sm font-bold text-slate-800 mb-1">第2希望 <span class="text-red-500">*</span></label>
+                        <select required class="w-full px-3 py-2 border-2 border-slate-300 rounded-xl focus:border-slate-900 focus:outline-none text-sm bg-white">
+                            <option value="">選択してください</option>
+                            <option value="1">1. 国語「ありがたきもの」</option>
+                            <option value="2">2. 地理「防災と地理」</option>
+                            <option value="3">3. 数学「数楽入門」</option>
+                            <option value="4">4. 物理「波の性質を知ろう」</option>
+                            <option value="5">5. 化学「ナイロンをつくろう」</option>
+                            <option value="6">6. 生物「ニワトリの脳の解剖 (コケニキ)」</option>
+                            <option value="7">7. 英語「Welcome to Hamako!」</option>
+                            <option value="8">8. 美術「平面作品制作」</option>
+                            <option value="9">9. 情報「仮想空間へ go! (VR)」</option>
+                        </select>
+                    </div>
+                    <div>
+                        <label class="block text-sm font-bold text-slate-800 mb-1">第3希望 <span class="text-red-500">*</span></label>
+                        <select required class="w-full px-3 py-2 border-2 border-slate-300 rounded-xl focus:border-slate-900 focus:outline-none text-sm bg-white">
+                            <option value="">選択してください</option>
+                            <option value="1">1. 国語「ありがたきもの」</option>
+                            <option value="2">2. 地理「防災と地理」</option>
+                            <option value="3">3. 数学「数楽入門」</option>
+                            <option value="4">4. 物理「波の性質を知ろう</option>
+                            <option value="5">5. 化学「ナイロンをつくろう」</option>
+                            <option value="6">6. 生物「ニワトリの脳の解剖 (コケニキ)」</option>
+                            <option value="7">7. 英語「Welcome to Hamako!」</option>
+                            <option value="8">8. 美術「平面作品制作」</option>
+                            <option value="9">9. 情報「仮想空間へ go! (VR)」</option>
+                        </select>
+                    </div>
+                </div>
+
+                <div>
+                    <label class="block text-sm font-bold text-slate-800 mb-1">保護者の同伴</label>
+                    <div class="flex gap-4 mt-1">
+                        <label class="flex items-center gap-2 text-sm cursor-pointer">
+                            <input type="radio" name="parent" value="yes" class="accent-slate-900"> 同伴する
+                        </label>
+                        <label class="flex items-center gap-2 text-sm cursor-pointer">
+                            <input type="radio" name="parent" value="no" checked class="accent-slate-900"> 同伴しない
+                        </label>
+                    </div>
+                </div>
+
+                <div class="pt-4">
+                    <button type="submit" class="w-full bg-red-500 hover:bg-red-600 text-white font-extrabold text-lg py-4 rounded-2xl border-4 border-slate-900 shadow-[4px_4px_0px_0px_rgba(15,23,42,1)] hover:translate-y-0.5 hover:shadow-[2px_2px_0px_0px_rgba(15,23,42,1)] transition-all">
+                        体験授業を申し込む！ 🔥
+                    </button>
+                    <p class="text-[10px] text-center text-slate-400 mt-2">※これはデザイン用のデモフォームです。実際に送信されることはありません。</p>
+                </div>
+            </form>
+        </div>
+    </section>
+
+    <!-- フッター -->
+    <footer class="bg-slate-900 text-slate-300 py-12 border-t-4 border-slate-950">
+        <div class="container mx-auto px-4 max-w-5xl text-center space-y-4">
+            <p class="text-xl font-handwritten text-white">
+                島根県立浜田高等学校 全日制課程
+            </p>
+            <p class="text-xs text-slate-400">
+                〒697-0024 島根県浜田市黒川町 3749 / TEL: 0855-22-0045 / FAX: 0855-22-0046
+            </p>
+            <div class="flex justify-center gap-6 text-xs text-slate-500 pt-4 border-t border-slate-800">
+                <span>© 2026 島根県立浜田高等学校. All Characters & Concepts Reserved.</span>
+            </div>
+        </div>
+    </footer>
+
+    <!-- 通知モーダルUI (alert()の代替) -->
+    <div id="successModal" class="fixed inset-0 bg-black/60 backdrop-blur-sm z-50 flex items-center justify-center hidden p-4">
+        <div class="bg-white border-4 border-slate-900 p-8 rounded-3xl max-w-sm w-full text-center shadow-[8px_8px_0px_0px_rgba(245,158,11,1)]">
+            <div class="w-20 h-20 bg-green-100 text-green-600 rounded-full flex items-center justify-center mx-auto mb-4 text-4xl animate-bounce">
+                🎉
+            </div>
+            <h4 class="text-xl font-bold text-slate-900 font-handwritten mb-2">申し込み完了！</h4>
+            <p class="text-sm text-slate-600 mb-6">
+                オープンスクールへの架空の申し込みを受領しました！コケニキとモッソリーニが浜田高校でお待ちしております！
+            </p>
+            <button onclick="closeModal()" class="w-full bg-slate-900 text-white font-bold py-2.5 rounded-xl hover:bg-slate-800 transition-colors">
+                閉じる
+            </button>
+        </div>
+    </div>
+
+    <!-- JavaScript ロジック -->
+    <script>
+        // 診断シミュレーターの簡易ロジック
+        function checkClass(type) {
+            const resultBox = document.getElementById('result-box');
+            const resultTitle = document.getElementById('result-title');
+            const resultDesc = document.getElementById('result-desc');
+
+            resultBox.classList.remove('hidden');
+
+            if (type === 'love') {
+                resultTitle.innerHTML = '💖 No.7 英語 & No.8 美術 がオススメ！';
+                resultDesc.innerHTML = '「目立ちたい！恋をしたい！」という情熱溢れるあなたには、アクティブに自己表現ができる英語や美術がぴったり。モッソリーニのようにパッション全開でアピールしよう！';
+            } else if (type === 'food') {
+                resultTitle.innerHTML = '🐔 No.6 生物（コケニキの部屋） が超オススメ！';
+                resultDesc.innerHTML = '「から揚げ大好き！解剖も興味ある！」そんなエッジの効いたあなたには生物一択。28歳のベテランコケニキが直々に教えるニワトリの脳の解剖は、一生モノの体験になること間違いなし！';
+            } else if (type === 'future') {
+                resultTitle.innerHTML = '🥽 No.9 情報（仮想空間へ go!） がオススメ！';
+                resultDesc.innerHTML = 'ゲームが大好きで未来のガジェットに目がないあなた。VR空間での体験を通して、浜田高校の情報科のレベルの高さと、最先端のワクワクに没入しよう！';
+            } else if (type === 'study') {
+                resultTitle.innerHTML = '📐 No.3 数学（数楽入門） がオススメ！';
+                resultDesc.innerHTML = '頭を使うのが大好きで、ナゾトキが解けたときの快感がたまらないあなた。パズル感覚で思考力を鍛える「数楽（すうがく）」のトリコになっちゃうはず！';
+            }
+        }
+
+        // フォーム送信アクション
+        function handleSubmit(event) {
+            event.preventDefault();
+            // カスタムモーダルを表示
+            document.getElementById('successModal').classList.remove('hidden');
+        }
+
+        // モーダルを閉じる
+        function closeModal() {
+            document.getElementById('successModal').classList.add('hidden');
+        }
+    </script>
+</body>
+</html>
